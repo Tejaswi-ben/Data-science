@@ -1,0 +1,26 @@
+[
+    {
+        "RollNo":101,
+        "Name":"Anusha",
+        "Department":"IT",
+        "Marks":89
+    },
+    {
+        "RollNo":102,
+        "Name":"Babitha",
+        "Department":"IT",
+        "Marks":92
+    },
+    {
+        "RollNo":103,
+        "Name":"Charitha",
+        "Department":"CSE",
+        "Marks":88
+    },
+    {
+        "RollNo":104,
+        "Name":"Tejaswi",
+        "Department":"ECE",
+        "Marks":85
+    }
+]
